@@ -31,7 +31,7 @@ The node is designed around the resolution presets commonly used for Minimax H3 
 
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com/<your-username>/minimax-h3-resolution-picker.git
+   git clone https://github.com/cgew85/minimax-h3-resolution-picker.git
    ```
 
    Alternatively, download the repository as a ZIP file and extract the `minimax-h3-resolution-picker` folder into `ComfyUI/custom_nodes/`.
