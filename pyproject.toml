@@ -1,0 +1,14 @@
+# pyproject.tom
+[project]
+name = "minimax-h3-resolution-picker"
+description = "A ComfyUI custom node for selecting MiniMax H3 resolution presets. Choose a megapixel value and aspect ratio, preview the resolution, and connect width, height, orientation, and aspect ratio outputs to your workflow."
+version = "1.0.0"
+license = {text = "MIT"}
+
+[project.urls]
+Repository = "https://github.com/cgew85/minimax-h3-resolution-picker"
+
+[tool.comfy]
+PublisherId = "cgew85"
+DisplayName = "minimax-h3-resolution-picker"
+Icon = ""
